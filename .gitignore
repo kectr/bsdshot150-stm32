@@ -1,0 +1,33 @@
+# STM32CubeIDE / STM32CubeMX otomatik üretilen dosyalar
+*.ioc
+.mxproject
+.project
+.cproject
+.settings/
+
+# Derleme çıktıları
+dshot_150/build/
+
+# Sürücüler (büyük, her yerden indirilebilir)
+dshot_150/Drivers/
+
+# HAL MSP (STM32CubeMX üretir, elle dokunulmaz)
+# dshot_150/Core/Src/stm32f1xx_hal_msp.c
+
+# Sistem / Newlib dosyaları
+dshot_150/Core/Src/syscalls.c
+dshot_150/Core/Src/sysmem.c
+dshot_150/Core/Src/system_stm32f1xx.c
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Binary / ELF çıktıları
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
